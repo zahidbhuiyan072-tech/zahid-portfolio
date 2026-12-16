@@ -87,7 +87,7 @@ const CONTENT = {
     name: CONTENT.name,
     role: CONTENT.role,
     code: "ID · 2026 · ZB-01",
-    photo: "assets/me-card.webp",                       // your face photo, any size
+    photo: "me-card.webp",                       // your face photo, any size
     strapText: CONTENT.strap, // repeated along the strap
     anchorX: innerWidth < 860 ? 0.5 : 0.76,                              // where the strap hangs from: 0 = left edge, 1 = right edge
   };
@@ -241,8 +241,8 @@ const CONTENT = {
      "Edit this photo. Keep everything exactly the same: same person, same pose, same framing, same crop,
       same background, same lighting. Only change the person into Batman: full mask and suit. Photorealistic." */
   const CONFIG = {
-    normal: "assets/me-normal.webp",
-    hero: "assets/me-mask.webp",
+    normal: "me-normal.webp",
+    hero: "me-mask.webp",
     size: 0.2,        // lens radius on hover, as a share of the photo width
     pressSize: 0.32,  // lens radius while the mouse is held down
     smooth: 0.18,     // how fast the lens follows (1 = instantly)
@@ -349,7 +349,7 @@ const CONTENT = {
 
   // load the heavy 3D last, only on computers, once the page is idle
   if (finePointer && !reduceMotion) {
-    const go = () => { frame.src = `collab/venom.html?label=${encodeURIComponent(CONFIG.label)}`; };
+    const go = () => { frame.src = `venom.html?label=${encodeURIComponent(CONFIG.label)}`; };
     setTimeout(() => ("requestIdleCallback" in window ? requestIdleCallback(go, { timeout: 3000 }) : go()), 800);
   } else {
     frame.remove();
