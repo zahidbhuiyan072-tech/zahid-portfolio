@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Zahidul Islam Bhuiyan · General Manager</title>
+<meta name="description" content="Zahidul Islam Bhuiyan is a general manager who leads teams and builds online businesses that grow.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader"><span>● REC <b id="tc">00:00:00:00</b></span></div>
+<div class="progress" id="progress"></div>
+<nav class="nav" id="nav"><a href="#top" class="nav__name">Zahidul Islam Bhuiyan</a><a href="#work">Work</a><a href="#process">Process</a><a href="#about">About</a><a href="#contact" class="nav__cta">Let’s talk</a></nav>
+
+<header class="hero" id="top">
+  <div class="stage" id="stage">
+    <svg class="lanyard" aria-hidden="true"><path id="strapPath" class="lanyard__strap" d=""/><text class="lanyard__text"><textPath href="#strapPath" id="strapText"></textPath></text></svg>
+    <div class="card" id="card" role="img" aria-label="ID card. You can drag it.">
+      <div class="card__inner">
+        <div class="card__clip" aria-hidden="true"><span></span></div><div class="card__slot" aria-hidden="true"></div>
+        <div class="card__head"><span>CREW PASS</span><span class="card__rec"><i></i>REC</span></div>
+        <div class="card__photo"><img id="cardPhoto" alt="" draggable="false"><span class="card__corner tl"></span><span class="card__corner tr"></span><span class="card__corner bl"></span><span class="card__corner br"></span></div>
+        <div class="card__role" id="cardRole"></div><div class="card__name" id="cardName"></div>
+        <div class="card__foot" aria-hidden="true"><span class="card__code" id="cardCode"></span><span class="card__bars"></span></div>
+        <div class="card__holo" aria-hidden="true"></div>
+      </div>
+    </div>
+    <p class="hint" id="hint">Grab the card ↑</p>
+  </div>
+  <div class="hero__text">
+    <span class="badge"><i></i>Open to collaborations</span>
+    <h1><span>Zahidul</span><span>Islam</span><span>Bhuiyan</span></h1>
+    <p class="hero__tag" id="tagline"></p>
+    <div class="hero__btns"><a class="btn btn--gold" href="#work">See my work</a><a class="btn" href="#contact">Start a project</a></div>
+    <ul class="tools" id="tools"></ul>
+  </div>
+</header>
+
+<div class="strip" aria-hidden="true"><div class="strip__track" id="strip"></div></div>
+
+<section class="sec" id="work">
+  <p class="label">01 — Experience</p>
+  <div class="sec__head"><h2>Where I’ve led, built and sold.</h2><div class="arrows"><button id="prev" aria-label="Previous">←</button><button id="next" aria-label="Next">→</button></div></div>
+  <div class="rail" id="rail"></div>
+</section>
+
+<section class="sec" id="process">
+  <p class="label">02 — Process</p>
+  <h2>How a business grows.</h2>
+  <div class="proc" id="proc">
+    <div class="tline" id="tl">
+      <div class="tline__rows" id="tlRows"></div><div class="tline__head" id="playhead"></div>
+    </div>
+    <ol class="steps" id="steps"></ol>
+  </div>
+</section>
+
+<section class="sec about" id="about">
+  <p class="label">03 — About</p>
+  <div class="about__grid">
+    <div class="reveal" id="reveal">
+      <div class="reveal__frame" id="frame"><img id="normal" alt="Portrait of Zahidul Islam Bhuiyan" draggable="false"><div class="reveal__hero" id="heroLayer"><img id="hero" alt="" draggable="false"></div><span class="reveal__ring" id="ring"></span></div>
+      <p class="reveal__hint">Hover the photo · tap and drag on phones</p>
+    </div>
+    <div><h2>I build teams around customers.</h2><div id="bio"></div><ul class="pills" id="pills"></ul></div>
+  </div>
+</section>
+
+<section class="sec" id="contact">
+  <div class="contact">
+    <p class="label">04 — Contact</p>
+    <h2>Let’s make something worth growing.</h2>
+    <div class="rows">
+      <div class="row"><span>Email</span><a id="emailLink"></a><button id="copy" type="button">Copy</button></div>
+      <div class="row"><span>WhatsApp</span><a id="waLink" target="_blank" rel="noopener"></a><a class="row__go" id="waGo" target="_blank" rel="noopener">Message</a></div>
+    </div>
+    <div class="socials" id="socials"></div>
+  </div>
+  <p class="foot">© <span id="yr"></span> Zahidul Islam Bhuiyan · Goo button by exteestudio (MIT)</p>
+</section>
+
+<div class="cursor" id="cur" aria-hidden="true"><i class="cur__halo"></i><i class="cur__ring"></i><i class="cur__dot"></i></div>
+<iframe class="venom-frame" id="venomFrame" title="Let's collab button" aria-hidden="true" tabindex="-1"></iframe>
+<a class="venom-hit" id="venomHit">let’s collab</a>
+<p id="status" hidden></p>
+<script src="script.js"></script>
+</body>
+</html>
